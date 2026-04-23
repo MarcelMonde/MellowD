@@ -58,7 +58,7 @@ default-features = false
 features = ["lowmemory", "rand"]
 
 [dependencies.rand]
-version = "0.8.5"
+version = "0.8.6"
 default-features = false
 
 [target.'cfg(not(target_arch = "arm"))'.dependencies.rand]
